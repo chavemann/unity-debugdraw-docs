@@ -1,0 +1,1354 @@
+{
+  "source_base_path": "D:/UnityProjects/_Packages/DebugDraw/Docs~",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Draw.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Draw.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Draw",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.CameraLookController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.FreeCamera.CameraLookController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.FreeCamera.CameraLookController",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.CameraLookController.yml\" sourcestartlinenumber=\"1\">Handles the mouse look functionality of the <xref href=\"C.DebugDraw.FreeCamera.DebugCamera\" data-throw-if-not-resolved=\"false\"></xref>.<br>\nMust be provided an <xref href=\"C.DebugDraw.FreeCamera.IInputHandler\" data-throw-if-not-resolved=\"false\"></xref> to function.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.DebugCamera.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.FreeCamera.DebugCamera.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.FreeCamera.DebugCamera",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.DebugCamera.yml\" sourcestartlinenumber=\"1\">A simple fre camera controlled with the WASD keys and mouse for\nquick debugging.<br>\nUse the <xref href=\"C.DebugDraw.FreeCamera.DebugCamera.Toggle\" data-throw-if-not-resolved=\"false\"></xref> to swap to and from the debug camera.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.IInputHandler.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.FreeCamera.IInputHandler.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.FreeCamera.IInputHandler",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.IInputHandler.yml\" sourcestartlinenumber=\"1\">A simple wrapper to allow supporting both the old and new input system.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.InputHandlerOld.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.FreeCamera.InputHandlerOld.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.FreeCamera.InputHandlerOld",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.FreeCamera.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.FreeCamera.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.FreeCamera",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.ScopedProperty-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.ScopedProperty-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.ScopedProperty<T>",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.ColorScope.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Scopes.ColorScope.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Scopes.ColorScope",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.ColorScope.yml\" sourcestartlinenumber=\"1\">Sets the draw color for all visuals within this scope.<br></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.FacingScope.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Scopes.FacingScope.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Scopes.FacingScope",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.FacingScope.yml\" sourcestartlinenumber=\"1\">Sets default facing/plane for all visuals in this scope.<br>\nOnly applicable to visuals with a facing/up property.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.OutputScope.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Scopes.OutputScope.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Scopes.OutputScope",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.OutputScope.yml\" sourcestartlinenumber=\"1\">All subsequent draw calls will be immediately rendered to a temporary\nmesh, which can be retrieved with <xref href=\"C.DebugDraw.Draw.GetOutput(UnityEngine.Mesh%40%2cUnityEngine.Mesh%40%2cUnityEngine.Mesh%40)\" data-throw-if-not-resolved=\"false\"></xref>.<br>\nNote that certain camera related functionality, such as auto size or\nresolution, may not work as expected and should not be used within\nan output scope.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.SpaceScope.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Scopes.SpaceScope.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Scopes.SpaceScope",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.SpaceScope.yml\" sourcestartlinenumber=\"1\">Sets the space/transform for all visual position values within this scope.<br></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Scopes.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Scopes.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Scopes",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpirationType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Timing.ExpirationType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Timing.ExpirationType",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpirationType.yml\" sourcestartlinenumber=\"1\">Controls how long a DebugDraw visual is drawn for.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Timing.ExpiryTime.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Timing.ExpiryTime",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml\" sourcestartlinenumber=\"1\">Represents an expiry time for a visual controlling how it will\nbe rendered for.<br></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Timing.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Timing.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Timing",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.ArrowHeadData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.ArrowHeadData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.ArrowHeadData",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.ArrowHeadData.yml\" sourcestartlinenumber=\"1\">Settings controlling how an <xref href=\"C.DebugDraw.Visuals.Data.Arrow\" data-throw-if-not-resolved=\"false\"></xref> head is rendered.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.ArrowHeadShape.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.ArrowHeadShape.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.ArrowHeadShape",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.ArrowHeadShape.yml\" sourcestartlinenumber=\"1\">Controls the shape of an <xref href=\"C.DebugDraw.Visuals.Data.Arrow\" data-throw-if-not-resolved=\"false\"></xref>'s head.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.AxisSide.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.AxisSide.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.AxisSide",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.AxisSide.yml\" sourcestartlinenumber=\"1\">Controls whether an <xref href=\"C.DebugDraw.Visuals.Data.Axis\" data-throw-if-not-resolved=\"false\"></xref> points in bother directions from its center point,\nonly in the positive, or only in the negative direction.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.ConeCap.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.ConeCap.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.ConeCap",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.ConeCap.yml\" sourcestartlinenumber=\"1\">Controls the cap drawn at the end of a <xref href=\"C.DebugDraw.Visuals.Data.Cone\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.Dash.Values.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.Dash.Values.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.Dash.Values",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.Dash.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.Dash.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.Dash",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Dash.yml\" sourcestartlinenumber=\"1\">Defines the properties of a dash line.<br>\nCan be implicitly created from a single <xref href=\"System.Single\" data-throw-if-not-resolved=\"false\"></xref> to\nspecify a uniform dash and g ap value.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.Facing.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.Facing.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.Facing",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Facing.yml\" sourcestartlinenumber=\"1\">Controls how visuals are oriented, e.g. the normal/up/facing\nvector of a circle.<br>\n<br>\nFor convenience any of the following can be used directly anywhere a\n<xref href=\"C.DebugDraw.Types.Facing\" data-throw-if-not-resolved=\"false\"></xref> value is expected:</p>\n<ul><li>\n\tAny of the <xref href=\"C.DebugDraw.Types.FacingMode\" data-throw-if-not-resolved=\"false\"></xref> enums. (Note that can't be valid for\n\t<xref href=\"C.DebugDraw.Types.FacingMode.Value\" data-throw-if-not-resolved=\"false\"></xref> as this requires explicitly specifying\n\ta direction.)\n</li><li>A <xref href=\"Unity.Mathematics.float3\" data-throw-if-not-resolved=\"false\"></xref> or <xref href=\"UnityEngine.Vector3\" data-throw-if-not-resolved=\"false\"></xref>.</li><li>\n\tA <xref href=\"Unity.Mathematics.float4\" data-throw-if-not-resolved=\"false\"></xref> or <xref href=\"UnityEngine.Vector4\" data-throw-if-not-resolved=\"false\"></xref> with\n\t<xref href=\"Unity.Mathematics.float4.xyz\" data-throw-if-not-resolved=\"false\"></xref> representing the <xref href=\"C.DebugDraw.Types.Facing.axis\" data-throw-if-not-resolved=\"false\"></xref> and\n\t<xref href=\"Unity.Mathematics.float4.w\" data-throw-if-not-resolved=\"false\"></xref> the <xref href=\"C.DebugDraw.Types.Facing.rotation\" data-throw-if-not-resolved=\"false\"></xref>.\n</li></ul>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.FacingMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.FacingMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.FacingMode",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.FacingMode.yml\" sourcestartlinenumber=\"1\">See <xref href=\"C.DebugDraw.Types.Facing\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.MinMax.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.MinMax.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.MinMax",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.MinMax.yml\" sourcestartlinenumber=\"1\">Represents an upper and lower limit.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.Orientation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.Orientation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.Orientation",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.Size.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.Size",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"1\">Allow representing different kinds of sizes, e.g. absolute or relative.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.SizeMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.SizeMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.SizeMode",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.SizeMode.yml\" sourcestartlinenumber=\"1\">See <xref href=\"C.DebugDraw.Types.Size\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextAlign.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.TextAlign.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.TextAlign",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextAlign.yml\" sourcestartlinenumber=\"1\">Controls how text is anchored and aligned in relation to its position.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextJustification.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.TextJustification.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.TextJustification",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextJustification.yml\" sourcestartlinenumber=\"1\">Controls the alignment of multiple lines of text.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextRenderStyle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.TextRenderStyle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types.TextRenderStyle",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.TextRenderStyle.yml\" sourcestartlinenumber=\"1\">The different text rendering style.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Types.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Types.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Types",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.UpdateMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.UpdateMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.UpdateMode",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.UpdateMode.yml\" sourcestartlinenumber=\"1\">Controls when the DebugDraw system updates itself.<br>\nIt's important to set this appropriately depending on where your game logic happens.<br>\n<br>\nIf you are using DebugDraw inside FixedUpdate, set the update mode to FixedUpdate to prevent\npossible flickering visuals.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.VertexData.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.VertexData.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.VertexData",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.VertexData.yml\" sourcestartlinenumber=\"1\">Used internally to represent vertex data, but can also\nbe used as a lower level way to pass data for <xref href=\"C.DebugDraw.Visuals.Data.PolyLine\" data-throw-if-not-resolved=\"false\"></xref>s.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Arc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Arc.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Arc",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Arc.yml\" sourcestartlinenumber=\"1\">Draws a wireframe arc.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.ArcExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.ArcExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.ArcExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Arrow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Arrow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Arrow",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Arrow.yml\" sourcestartlinenumber=\"1\">Draws an arrow between two points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.ArrowExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.ArrowExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.ArrowExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Axis.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Axis.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Axis",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Axis.yml\" sourcestartlinenumber=\"1\">Draws three lines representing the X, Y, an Z axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.AxisExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.AxisExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.AxisExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Box.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Box.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Box",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Box.yml\" sourcestartlinenumber=\"1\">Draws a wireframe box.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.BoxExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.BoxExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.BoxExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Capsule.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Capsule.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Capsule",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Capsule.yml\" sourcestartlinenumber=\"1\">Draws a wireframe capsule.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.CapsuleExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.CapsuleExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.CapsuleExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Circle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Circle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Circle",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Circle.yml\" sourcestartlinenumber=\"1\">Draws a wireframe circle.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.CircleExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.CircleExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.CircleExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cone.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Cone.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Cone",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cone.yml\" sourcestartlinenumber=\"1\">Draws a 3D cone.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.ConeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.ConeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.ConeExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cross.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Cross.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Cross",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cross.yml\" sourcestartlinenumber=\"1\">Draws a 2D cross on the plane defined by the given <xref href=\"C.DebugDraw.Visuals.Data.Cross.facing\" data-throw-if-not-resolved=\"false\"></xref> axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.CrossExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.CrossExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.CrossExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cylinder.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Cylinder.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Cylinder",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Cylinder.yml\" sourcestartlinenumber=\"1\">Draws a wireframe cylinder, as two circles connected by four lines.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.CylinderExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.CylinderExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.CylinderExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedLine.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedLine",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLine.yml\" sourcestartlinenumber=\"1\">Draws a dashed line between two points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLine3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedLine3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedLine3D",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLine3D.yml\" sourcestartlinenumber=\"1\">Draws a dashed 3D line with a width between two points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLine3DExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedLine3DExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedLine3DExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedLineExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedLineExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedLineExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedPolyLine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedPolyLine.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedPolyLine",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedPolyLine.yml\" sourcestartlinenumber=\"1\">Draws a series of connected dashed lines.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DashedPolyLineExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DashedPolyLineExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DashedPolyLineExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Dot.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Dot.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Dot",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Dot.yml\" sourcestartlinenumber=\"1\">A 3D &quot;dot&quot; with a radius. Rendered as a disc that always faces the camera.<br>\nHas various options to control this size, orientation, and resolution/shape.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.DotExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.DotExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.DotExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Line.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Line.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Line",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Line.yml\" sourcestartlinenumber=\"1\">Draws a line between two points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Line3D.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Line3D.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Line3D",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Line3D.yml\" sourcestartlinenumber=\"1\">Draws a 3D line with a width between two points.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Line3DExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Line3DExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Line3DExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.LineExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.LineExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.LineExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Pill.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Pill.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Pill",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Pill.yml\" sourcestartlinenumber=\"1\">Draws a 2D wireframe capsule.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.PillExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.PillExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.PillExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.PolyLine.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.PolyLine.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.PolyLine",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.PolyLine.yml\" sourcestartlinenumber=\"1\">Draws a series of connected lines.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.PolyLineExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.PolyLineExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.PolyLineExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Quad.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Quad.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Quad",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Quad.yml\" sourcestartlinenumber=\"1\">Draws a wireframe quad from four vertices.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.QuadExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.QuadExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.QuadExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Rectangle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Rectangle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Rectangle",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Rectangle.yml\" sourcestartlinenumber=\"1\">Draws a 2D wireframe rectangle on the plane defined by the given <xref href=\"C.DebugDraw.Visuals.Data.Rectangle.facing\" data-throw-if-not-resolved=\"false\"></xref> axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.RectangleExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.RectangleExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.RectangleExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Sphere.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Sphere.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Sphere",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Sphere.yml\" sourcestartlinenumber=\"1\">Draws a wireframe sphere, comprised of three circles along each axis.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.SphereExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.SphereExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.SphereExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Style.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Style.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Style",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Style.yml\" sourcestartlinenumber=\"1\">Stores color codes for <xref href=\"C.DebugDraw.Visuals.Data.Text\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Text.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Text.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Text",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Text.yml\" sourcestartlinenumber=\"1\">Draws 3D text in the world.<br>\nNote that only basic ASCII characters plus a few extras are supported to keep the\nfont atlas size to a minimum, though the character set can be customized if\nnecessary - see DOC LINK HERE</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.TextExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.TextExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.TextExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Triangle.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Triangle.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Triangle",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Triangle.yml\" sourcestartlinenumber=\"1\">Draws a wireframe triangle from three vertices.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.TriangleExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.TriangleExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.TriangleExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Wedge.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.Wedge.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.Wedge",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.Wedge.yml\" sourcestartlinenumber=\"1\">Draws a wireframe wedge. This is similar to an <xref href=\"C.DebugDraw.Visuals.Data.Arc\" data-throw-if-not-resolved=\"false\"></xref>,\nbut is closed off on both ends, and has options for an inner radius.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.WedgeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.WedgeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data.WedgeExtensions",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.Data",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.VisualRef-1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.VisualRef-1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals.VisualRef<T>",
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.VisualRef-1.yml\" sourcestartlinenumber=\"1\">Used to store references to long-lived visuals that may need to be\nmanually deleted in the future.<br>\nSince visual data can be deleted or recycled automatically, this includes\nchecks to ensure that the reference is still valid.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.Visuals.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.Visuals.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw.Visuals",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../../_Docs/DebugDraw/api/C.DebugDraw.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/C.DebugDraw.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "C.DebugDraw",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "../../_Docs/DebugDraw/api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/contexts.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/contexts.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/index.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/scopes.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/scopes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/shapes.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/shapes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "favicon.svg",
+      "output": {
+        "resource": {
+          "relative_path": "favicon.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/contexts.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/contexts.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/resolution.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/resolution.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/scopes.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/scopes.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/shapes.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/shapes.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Redirection",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "logo.svg",
+      "output": {
+        "resource": {
+          "relative_path": "logo.svg"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

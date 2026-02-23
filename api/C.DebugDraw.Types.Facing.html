@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Struct Facing | DebugDraw Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Struct Facing | DebugDraw Documentation ">
+      
+      <meta name="description" content="Controls how visuals are oriented, e.g. the normal/up/facing vector of a circle.  For convenience any of the following can be used directly anywhere a  value is expected:  	Any of the  enums. (Note that can&#39;t be valid for 	 as this requires explicitly specifying 	a direction.) A  or . 	A  or  with 	 representing the  and 	 the .">
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/new/master/apiSpec/new?filename=C_DebugDraw_Types_Facing.md&amp;value=---%0Auid%3A%20C.DebugDraw.Types.Facing%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="C.DebugDraw.Types.Facing">
+
+
+
+  <h1 id="C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing" class="text-break">
+Struct Facing  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="markdown summary"><p>Controls how visuals are oriented, e.g. the normal/up/facing
+vector of a circle.<br>
+<br>
+For convenience any of the following can be used directly anywhere a
+<a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a> value is expected:</p>
+<ul><li>
+	Any of the <a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a> enums. (Note that can't be valid for
+	<a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Value">Value</a> as this requires explicitly specifying
+	a direction.)
+</li><li>A <span class="xref">Unity.Mathematics.float3</span> or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</a>.</li><li>
+	A <span class="xref">Unity.Mathematics.float4</span> or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector4.html">Vector4</a> with
+	<span class="xref">Unity.Mathematics.float4.xyz</span> representing the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_axis">axis</a> and
+	<span class="xref">Unity.Mathematics.float4.w</span> the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_rotation">rotation</a>.
+</li></ul>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public struct Facing</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="C_DebugDraw_Types_Facing__ctor_" data-uid="C.DebugDraw.Types.Facing.#ctor*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing__ctor_C_DebugDraw_Types_FacingMode_Unity_Mathematics_float3_System_Single_" data-uid="C.DebugDraw.Types.Facing.#ctor(C.DebugDraw.Types.FacingMode,Unity.Mathematics.float3,System.Single)">
+  Facing(FacingMode, float3, float)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Facing(FacingMode mode, float3 axis, float rotation)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mode</code> <a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a></dt>
+    <dd></dd>
+    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dd></dd>
+    <dt><code>rotation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing__ctor_" data-uid="C.DebugDraw.Types.Facing.#ctor*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing__ctor_Unity_Mathematics_float3_System_Single_" data-uid="C.DebugDraw.Types.Facing.#ctor(Unity.Mathematics.float3,System.Single)">
+  Facing(float3, float)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L46"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Facing(float3 axis, float rotation = 0)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dd></dd>
+    <dt><code>rotation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="C_DebugDraw_Types_Facing_Camera" data-uid="C.DebugDraw.Types.Facing.Camera">
+  Camera
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The facing/up vector will automatically face the camera based
+on the individual visual's position.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly Facing Camera</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Types_Facing_Global" data-uid="C.DebugDraw.Types.Facing.Global">
+  Global
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L32"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The facing/up vector will be inherited from the global default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static readonly Facing Global</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Types_Facing_axis" data-uid="C.DebugDraw.Types.Facing.axis">
+  axis
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float3 axis</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Types_Facing_mode" data-uid="C.DebugDraw.Types.Facing.mode">
+  mode
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public FacingMode mode</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Types_Facing_rotation" data-uid="C.DebugDraw.Types.Facing.rotation">
+  rotation
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The rotation in degrees around <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_axis">axis</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float rotation</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="C_DebugDraw_Types_Facing_GlobalOrCamera_" data-uid="C.DebugDraw.Types.Facing.GlobalOrCamera*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_GlobalOrCamera" data-uid="C.DebugDraw.Types.Facing.GlobalOrCamera">
+  GlobalOrCamera()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L78"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Facing GlobalOrCamera()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_Resolve_" data-uid="C.DebugDraw.Types.Facing.Resolve*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_Resolve_Unity_Mathematics_float3_" data-uid="C.DebugDraw.Types.Facing.Resolve(Unity.Mathematics.float3)">
+  Resolve(float3)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L85"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>If <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_mode">mode</a> is <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Camera">Camera</a>, <code class="paramref">cameraDirection</code> will
+be returned, otherwise returns the explicitly set direction.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float3 Resolve(float3 cameraDirection)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cameraDirection</code> <span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_SetFrom_" data-uid="C.DebugDraw.Types.Facing.SetFrom*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_SetFrom_C_DebugDraw_Types_Facing_" data-uid="C.DebugDraw.Types.Facing.SetFrom(C.DebugDraw.Types.Facing)">
+  SetFrom(Facing)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Handles automatically setting the facing value in the case that <code class="paramref">from</code>
+is <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Global">Global</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetFrom(Facing from)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>from</code> <a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_ToCamera_" data-uid="C.DebugDraw.Types.Facing.ToCamera*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_ToCamera" data-uid="C.DebugDraw.Types.Facing.ToCamera">
+  ToCamera()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L104"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Changes this Facing to <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Camera">Camera</a>,
+without altering its value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ToCamera()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_ToGlobal_" data-uid="C.DebugDraw.Types.Facing.ToGlobal*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_ToGlobal" data-uid="C.DebugDraw.Types.Facing.ToGlobal">
+  ToGlobal()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L92"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Changes this Facing to <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Global">Global</a>,
+without altering its value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ToGlobal()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_ToString_" data-uid="C.DebugDraw.Types.Facing.ToString*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_ToString" data-uid="C.DebugDraw.Types.Facing.ToString">
+  ToString()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L133"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override string ToString()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_ToValue_" data-uid="C.DebugDraw.Types.Facing.ToValue*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_ToValue" data-uid="C.DebugDraw.Types.Facing.ToValue">
+  ToValue()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L98"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Changes this Facing to <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Value">Value</a>,
+without altering its value.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ToValue()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_WithRotation_" data-uid="C.DebugDraw.Types.Facing.WithRotation*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_WithRotation_System_Single_" data-uid="C.DebugDraw.Types.Facing.WithRotation(System.Single)">
+  WithRotation(float)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L109"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Returns a copy of this <a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a> with the given rotation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly Facing WithRotation(float angle)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>angle</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <h2 class="section" id="operators">Operators
+</h2>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_C_DebugDraw_Types_Facing__Unity_Mathematics_float3" data-uid="C.DebugDraw.Types.Facing.op_Implicit(C.DebugDraw.Types.Facing)~Unity.Mathematics.float3">
+  implicit operator float3(Facing)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L75"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator float3(Facing @this)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>this</code> <a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_C_DebugDraw_Types_FacingMode__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(C.DebugDraw.Types.FacingMode)~C.DebugDraw.Types.Facing">
+  implicit operator Facing(FacingMode)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L72"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Facing(FacingMode mode)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mode</code> <a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_Unity_Mathematics_float3__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(Unity.Mathematics.float3)~C.DebugDraw.Types.Facing">
+  implicit operator Facing(float3)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L60"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Facing(float3 axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_Unity_Mathematics_float4__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(Unity.Mathematics.float4)~C.DebugDraw.Types.Facing">
+  implicit operator Facing(float4)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L66"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Facing(float4 axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>axis</code> <span class="xref">float4</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_UnityEngine_Vector3__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(UnityEngine.Vector3)~C.DebugDraw.Types.Facing">
+  implicit operator Facing(Vector3)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Facing(Vector3 axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Types_Facing_op_Implicit_" data-uid="C.DebugDraw.Types.Facing.op_Implicit*"></a>
+
+  <h3 id="C_DebugDraw_Types_Facing_op_Implicit_UnityEngine_Vector4__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(UnityEngine.Vector4)~C.DebugDraw.Types.Facing">
+  implicit operator Facing(Vector4)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L69"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Facing(Vector4 axis)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector4.html">Vector4</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          DebugDraw Documentation
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Struct Text | DebugDraw Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Struct Text | DebugDraw Documentation ">
+      
+      <meta name="description" content="Draws 3D text in the world. Note that only basic ASCII characters plus a few extras are supported to keep the font atlas size to a minimum, though the character set can be customized if necessary - see DOC LINK HERE">
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/new/master/apiSpec/new?filename=C_DebugDraw_Visuals_Data_Text.md&amp;value=---%0Auid%3A%20C.DebugDraw.Visuals.Data.Text%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="C.DebugDraw.Visuals.Data.Text">
+
+
+
+  <h1 id="C_DebugDraw_Visuals_Data_Text" data-uid="C.DebugDraw.Visuals.Data.Text" class="text-break">
+Struct Text  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L20"><i class="bi bi-code-slash"></i></a>
+  </h1>
+
+  <div class="markdown summary"><p>Draws 3D text in the world.<br>
+Note that only basic ASCII characters plus a few extras are supported to keep the
+font atlas size to a minimum, though the character set can be customized if
+necessary - see DOC LINK HERE</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public struct Text</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+  <dl class="typelist extensionMethods">
+    <dt>Extension Methods</dt>
+    <dd>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Align_C_DebugDraw_Visuals_Data_Text__C_DebugDraw_Types_TextAlign_">TextExtensions.Align(ref Text, TextAlign)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Color_C_DebugDraw_Visuals_Data_Text__System_Nullable_UnityEngine_Color__">TextExtensions.Color(ref Text, Color?)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_FaceCamera_C_DebugDraw_Visuals_Data_Text__">TextExtensions.FaceCamera(ref Text)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Facing_C_DebugDraw_Visuals_Data_Text__C_DebugDraw_Types_Facing_">TextExtensions.Facing(ref Text, Facing)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Position_C_DebugDraw_Visuals_Data_Text__Unity_Mathematics_float3_">TextExtensions.Position(ref Text, float3)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Ref_C_DebugDraw_Visuals_Data_Text_">TextExtensions.Ref(Text)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Rotation_C_DebugDraw_Visuals_Data_Text__System_Single_">TextExtensions.Rotation(ref Text, float)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_SetDefault_C_DebugDraw_Visuals_Data_Text__">TextExtensions.SetDefault(ref Text)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Size_C_DebugDraw_Visuals_Data_Text__C_DebugDraw_Types_Size_">TextExtensions.Size(ref Text, Size)</a>
+  </div>
+  <div>
+      <a class="xref" href="C.DebugDraw.Visuals.Data.TextExtensions.html#C_DebugDraw_Visuals_Data_TextExtensions_Text_C_DebugDraw_Visuals_Data_Text__System_ReadOnlySpan_System_Char__">TextExtensions.Text(ref Text, ReadOnlySpan&lt;char&gt;)</a>
+  </div>
+  </dd></dl>
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_align" data-uid="C.DebugDraw.Visuals.Data.Text.align">
+  align
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L138"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Controls how the text is positioned relative to its
+origin.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TextAlign align</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.TextAlign.html">TextAlign</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_color" data-uid="C.DebugDraw.Visuals.Data.Text.color">
+  color
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L149"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The color of the text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Color? color</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://docs.unity3d.com/ScriptReference/Color.html">Color</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_defaultAlign" data-uid="C.DebugDraw.Visuals.Data.Text.defaultAlign">
+  defaultAlign
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L120"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The default alignment for all text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static TextAlign defaultAlign</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.TextAlign.html">TextAlign</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_facing" data-uid="C.DebugDraw.Visuals.Data.Text.facing">
+  facing
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L144"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The facing direction of this text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Facing facing</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Facing.html">Facing</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_position" data-uid="C.DebugDraw.Visuals.Data.Text.position">
+  position
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L125"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The position of this text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float3 position</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float3</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_size" data-uid="C.DebugDraw.Visuals.Data.Text.size">
+  size
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L131"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>The size of a line of text in world space.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Size size</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.Size.html">Size</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  </div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_OutlineColor_" data-uid="C.DebugDraw.Visuals.Data.Text.OutlineColor*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_OutlineColor" data-uid="C.DebugDraw.Visuals.Data.Text.OutlineColor">
+  OutlineColor
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L90"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Change the outline color for all text.<br>
+Only applicable when <a class="xref" href="C.DebugDraw.Visuals.Data.Text.html#C_DebugDraw_Visuals_Data_Text_RenderStyle">RenderStyle</a> is set to
+<a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html#C_DebugDraw_Types_TextRenderStyle_Outline">Outline</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Color OutlineColor { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://docs.unity3d.com/ScriptReference/Color.html">Color</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_OutlineWidth_" data-uid="C.DebugDraw.Visuals.Data.Text.OutlineWidth*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_OutlineWidth" data-uid="C.DebugDraw.Visuals.Data.Text.OutlineWidth">
+  OutlineWidth
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L105"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Change the outline width for all text. Limited to the range (0..4).<br>
+Only applicable when <a class="xref" href="C.DebugDraw.Visuals.Data.Text.html#C_DebugDraw_Visuals_Data_Text_RenderStyle">RenderStyle</a> is set to
+<a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html#C_DebugDraw_Types_TextRenderStyle_Outline">Outline</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float OutlineWidth { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_RenderStyle_" data-uid="C.DebugDraw.Visuals.Data.Text.RenderStyle*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_RenderStyle" data-uid="C.DebugDraw.Visuals.Data.Text.RenderStyle">
+  RenderStyle
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L29"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Sets the <a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html">style</a> for all text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static TextRenderStyle RenderStyle { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html">TextRenderStyle</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_ShadowColor_" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowColor*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_ShadowColor" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowColor">
+  ShadowColor
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Change the shadow color for all text.<br>
+Only applicable when <a class="xref" href="C.DebugDraw.Visuals.Data.Text.html#C_DebugDraw_Visuals_Data_Text_RenderStyle">RenderStyle</a> is set to
+<a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html#C_DebugDraw_Types_TextRenderStyle_DropShadow">DropShadow</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Color ShadowColor { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://docs.unity3d.com/ScriptReference/Color.html">Color</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_ShadowOffset_" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowOffset*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_ShadowOffset" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowOffset">
+  ShadowOffset
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L74"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Change the shadow offset for all text. Limited to the range (-2..2).<br>
+Only applicable when <a class="xref" href="C.DebugDraw.Visuals.Data.Text.html#C_DebugDraw_Visuals_Data_Text_RenderStyle">RenderStyle</a> is set to
+<a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html#C_DebugDraw_Types_TextRenderStyle_DropShadow">DropShadow</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float2 ShadowOffset { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_ShadowWidth_" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowWidth*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_ShadowWidth" data-uid="C.DebugDraw.Visuals.Data.Text.ShadowWidth">
+  ShadowWidth
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L59"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"><p>Change the shadow width for all text. Limited to the range (0..2).<br>
+Only applicable when <a class="xref" href="C.DebugDraw.Visuals.Data.Text.html#C_DebugDraw_Visuals_Data_Text_RenderStyle">RenderStyle</a> is set to
+<a class="xref" href="C.DebugDraw.Types.TextRenderStyle.html#C_DebugDraw_Types_TextRenderStyle_DropShadow">DropShadow</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float ShadowWidth { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  </div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="C_DebugDraw_Visuals_Data_Text_CalculateSize_" data-uid="C.DebugDraw.Visuals.Data.Text.CalculateSize*"></a>
+
+  <h3 id="C_DebugDraw_Visuals_Data_Text_CalculateSize" data-uid="C.DebugDraw.Visuals.Data.Text.CalculateSize">
+  CalculateSize()
+  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Visuals/Data/Text.cs/#L174"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="member-section">
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float2 CalculateSize()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">float2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          DebugDraw Documentation
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
