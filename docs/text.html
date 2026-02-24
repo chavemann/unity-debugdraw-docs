@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Text | DebugDraw Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Text | DebugDraw Documentation ">
+      
+      
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/blob/master/Docs~/docs/text.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="text">Text</h1>
+
+<p>Drawing text is also supported using the <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Text_Unity_Mathematics_float3_System_ReadOnlySpan_System_Char__C_DebugDraw_Types_Size_C_DebugDraw_Types_TextAlign_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">Draw.Text</a> methods.</p>
+<p>By default the following basic <code>ASCII</code> characters are supported, plus a few extra symbols.</p>
+<pre><code>&quot; !\&quot;#$%&amp;'()*+,-./0123456789:;&lt;=&gt;?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~•°↑↓←→&quot;
+</code></pre>
+<img src="../images/text/text.png" alt="Text" class="example">
+<h2 id="alignment">Alignment</h2>
+<p>Text alignment and justification can either be set manually using the
+<a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html">TextAlign</a> struct, or with the following
+predefined constants:</p>
+<ul>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_TopLeft">TextAlign.TopLeft</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_TopCenter">TextAlign.TopCenter</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_TopRight">TextAlign.TopRight</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_MiddleLeft">TextAlign.MiddleLeft</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_MiddleCenter">TextAlign.MiddleCenter</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_MiddleRight">TextAlign.MiddleRight</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_BottomLeft">TextAlign.BottomLeft</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_BottomCenter">TextAlign.BottomCenter</a></li>
+<li><a class="xref" href="../api/C.DebugDraw.Types.TextAlign.html#C_DebugDraw_Types_TextAlign_BottomRight">TextAlign.BottomRight</a></li>
+</ul>
+<pre><code class="lang-csharp">Draw.Text(new(0, 0, 0), &quot;Hello World&quot;, Color.white)
+   .Align(TextAlign.BottomCenter);
+
+// Manually set the Anchor, Justification, and Offset.
+Draw.Text(new(0, 0, 0), &quot;Hello World&quot;, Color.white)
+    .Align(new TextAlign(
+        new float2(0.25f, 0),
+        TextJustification.Left,
+        new float2(1, 0)));
+</code></pre>
+<img src="../images/text/alignment.png" alt="Text" class="example">
+<h2 id="colors">Colors</h2>
+<p>Text color can be changed be setting <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_TextColor">Draw.TextColor</a>,
+passing a color to the <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Text_Unity_Mathematics_float3_System_ReadOnlySpan_System_Char__C_DebugDraw_Types_Size_C_DebugDraw_Types_TextAlign_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">Draw.Text</a> method, or per-character using the special unicode escape codes.</p>
+<p>The codes <code>\u0004</code>-<code>\u0030</code> each represent a different color.<br>
+The <code>\0</code> code is the reset token which resets the color back to default.<br>
+Once a color code is used, any following text will be that color,
+until it's changed again with another color code.</p>
+<pre><code class="lang-csharp">// Draws the text &quot;This is Colored text&quot;, with the word &quot;Colored&quot; being red,
+// and the rest of the text yellow.
+Draw.Text(new(0, 0, 0), &quot;This is \u0006Colored\0 text.&quot;, Color.yellow);
+</code></pre>
+<img src="../images/text/red-text.png" alt="Red Text" class="example">
+<div class="text-color-grid">
+<div class="color"><div class="swatch reset"></div><code class="label">Reset</code></div>
+<div class="color"><div class="swatch" style="background:#ffffff;"></div><code class="label">\u0004</code></div>
+<div class="color"><div class="swatch" style="background:#000000;"></div><code class="label">\u0005</code></div>
+<div class="color"><div class="swatch" style="background:#ff0000;"></div><code class="label">\u0006</code></div>
+<div class="color"><div class="swatch" style="background:#00ff00;"></div><code class="label">\u0007</code></div>
+<div class="color"><div class="swatch" style="background:#0000ff;"></div><code class="label">\u0008</code></div>
+<div class="color"><div class="swatch" style="background:#ffea04;"></div><code class="label">\u0009</code></div>
+<div class="color"><div class="swatch" style="background:#00fdfd;"></div><code class="label">\u0011</code></div>
+<div class="color"><div class="swatch" style="background:#ff00ff;"></div><code class="label">\u0012</code></div>
+<div class="color"><div class="swatch" style="background:#7f7f7f;"></div><code class="label">\u0014</code></div>
+<div class="color"><div class="swatch" style="background:#00008b;"></div><code class="label">\u0015</code></div>
+<div class="color"><div class="swatch" style="background:#008b8b;"></div><code class="label">\u0016</code></div>
+<div class="color"><div class="swatch" style="background:#006400;"></div><code class="label">\u0017</code></div>
+<div class="color"><div class="swatch" style="background:#8b008b;"></div><code class="label">\u0018</code></div>
+<div class="color"><div class="swatch" style="background:#8b0000;"></div><code class="label">\u0019</code></div>
+<div class="color"><div class="swatch" style="background:#a33aff;"></div><code class="label">\u0020</code></div>
+<div class="color"><div class="swatch" style="background:#add8e6;"></div><code class="label">\u0021</code></div>
+<div class="color"><div class="swatch" style="background:#90ee90;"></div><code class="label">\u0022</code></div>
+<div class="color"><div class="swatch" style="background:#ff8c8c;"></div><code class="label">\u0023</code></div>
+<div class="color"><div class="swatch" style="background:#ffffc0;"></div><code class="label">\u0024</code></div>
+<div class="color"><div class="swatch" style="background:#30aebf;"></div><code class="label">\u0025</code></div>
+<div class="color"><div class="swatch" style="background:#8bc924;"></div><code class="label">\u0026</code></div>
+<div class="color"><div class="swatch" style="background:#dc3131;"></div><code class="label">\u0027</code></div>
+<div class="color"><div class="swatch" style="background:#ffee8b;"></div><code class="label">\u0028</code></div>
+<div class="color"><div class="swatch" style="background:#d2b48b;"></div><code class="label">\u0029</code></div>
+<div class="color"><div class="swatch" style="background:#008080;"></div><code class="label">\u0030</code></div>
+</div>
+<h2 id="style">Style</h2>
+<p>The style can also be changed global with the <a class="xref" href="../api/C.DebugDraw.Visuals.Data.Text.html">Text</a> static fields.<br>
+By default text is rendered with a semi-transparent outline.</p>
+<pre><code class="lang-csharp">// The available styles.
+Text.RenderStyle = TextRenderStyle.Normal;
+Text.RenderStyle = TextRenderStyle.Outline;
+Text.RenderStyle = TextRenderStyle.DropShadow;
+// Change the outline color.
+Text.OutlineColor = Color.red;
+</code></pre>
+<img src="../images/text/text-styles.png" alt="Red Text" class="example">
+
+</article>
+
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          DebugDraw Documentation
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

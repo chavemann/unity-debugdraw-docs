@@ -204,7 +204,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "C.DebugDraw.Timing.ExpiryTime",
-      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml\" sourcestartlinenumber=\"1\">Represents an expiry time for a visual controlling how it will\nbe rendered for.<br></p>\n"
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml\" sourcestartlinenumber=\"1\">Represents an expiry time for a visual controlling how it will\nbe rendered for.<br>\n<code sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml\" sourcestartlinenumber=\"3\">float</code> values can also be accepted in place of an explicit <code sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Timing.ExpiryTime.yml\" sourcestartlinenumber=\"3\">ExpiryTime</code>,\nin which case it will be interpreted as the number of seconds the visual\nwill last.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -316,7 +316,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "C.DebugDraw.Types.Facing",
-      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Facing.yml\" sourcestartlinenumber=\"1\">Controls how visuals are oriented, e.g. the normal/up/facing\nvector of a circle.<br>\n<br>\nFor convenience any of the following can be used directly anywhere a\n<xref href=\"C.DebugDraw.Types.Facing\" data-throw-if-not-resolved=\"false\"></xref> value is expected:</p>\n<ul><li>\n\tAny of the <xref href=\"C.DebugDraw.Types.FacingMode\" data-throw-if-not-resolved=\"false\"></xref> enums. (Note that can't be valid for\n\t<xref href=\"C.DebugDraw.Types.FacingMode.Value\" data-throw-if-not-resolved=\"false\"></xref> as this requires explicitly specifying\n\ta direction.)\n</li><li>A <xref href=\"Unity.Mathematics.float3\" data-throw-if-not-resolved=\"false\"></xref> or <xref href=\"UnityEngine.Vector3\" data-throw-if-not-resolved=\"false\"></xref>.</li><li>\n\tA <xref href=\"Unity.Mathematics.float4\" data-throw-if-not-resolved=\"false\"></xref> or <xref href=\"UnityEngine.Vector4\" data-throw-if-not-resolved=\"false\"></xref> with\n\t<xref href=\"Unity.Mathematics.float4.xyz\" data-throw-if-not-resolved=\"false\"></xref> representing the <xref href=\"C.DebugDraw.Types.Facing.axis\" data-throw-if-not-resolved=\"false\"></xref> and\n\t<xref href=\"Unity.Mathematics.float4.w\" data-throw-if-not-resolved=\"false\"></xref> the <xref href=\"C.DebugDraw.Types.Facing.rotation\" data-throw-if-not-resolved=\"false\"></xref>.\n</li></ul>\n"
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Facing.yml\" sourcestartlinenumber=\"1\">Controls how visuals are oriented, e.g. the normal/up/facing\nvector of a circle.<br>\n<br>\nFor convenience any of the following can be used directly anywhere a\n<xref href=\"C.DebugDraw.Types.Facing\" data-throw-if-not-resolved=\"false\"></xref> value is expected:</p>\n<ul><li>\n\tAny of the <xref href=\"C.DebugDraw.Types.FacingMode\" data-throw-if-not-resolved=\"false\"></xref> enums. (Note that can't be valid for\n\t<xref href=\"C.DebugDraw.Types.FacingMode.Value\" data-throw-if-not-resolved=\"false\"></xref> as this requires explicitly specifying\n\ta direction.)\n</li><li>\n\tA <xref href=\"Unity.Mathematics.float3?text=float3\" data-throw-if-not-resolved=\"false\"></xref>\n\tor <xref href=\"UnityEngine.Vector3\" data-throw-if-not-resolved=\"false\"></xref>.</li><li>\n\tA <xref href=\"Unity.Mathematics.float4?text=float4\" data-throw-if-not-resolved=\"false\"></xref>\n\tor <xref href=\"UnityEngine.Vector4\" data-throw-if-not-resolved=\"false\"></xref> with\n\t<xref href=\"Unity.Mathematics.float4.xyz?text=float4.xyz\" data-throw-if-not-resolved=\"false\"></xref>\n\trepresenting the <xref href=\"C.DebugDraw.Types.Facing.axis\" data-throw-if-not-resolved=\"false\"></xref> and\n\t<xref href=\"Unity.Mathematics.float4.w?text=float4.w\" data-throw-if-not-resolved=\"false\"></xref> the <xref href=\"C.DebugDraw.Types.Facing.rotation\" data-throw-if-not-resolved=\"false\"></xref>.\n</li></ul>\n"
     },
     {
       "type": "ManagedReference",
@@ -372,7 +372,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "C.DebugDraw.Types.Size",
-      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"1\">Allow representing different kinds of sizes, e.g. absolute or relative.</p>\n"
+      "Summary": "<p sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"1\">Allow representing different kinds of sizes, e.g. absolute or relative.<br>\nFor convenience <code sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"2\">float</code> will be implicitly converted to an absolute size,\nso any parameter expecting a <code sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"3\">Size</code> can simply be passed a <code sourcefile=\"../../_Docs/DebugDraw/api/C.DebugDraw.Types.Size.yml\" sourcestartlinenumber=\"3\">float</code> value.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -1231,20 +1231,20 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "docs/scopes.md",
+      "source_relative_path": "docs/scopes-and-defaults.md",
       "output": {
         ".html": {
-          "relative_path": "docs/scopes.html"
+          "relative_path": "docs/scopes-and-defaults.html"
         }
       },
       "version": ""
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "docs/shapes.md",
+      "source_relative_path": "docs/text.md",
       "output": {
         ".html": {
-          "relative_path": "docs/shapes.html"
+          "relative_path": "docs/text.html"
         }
       },
       "version": ""
@@ -1263,6 +1263,16 @@
       "version": ""
     },
     {
+      "type": "Conceptual",
+      "source_relative_path": "docs/visuals.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/visuals.html"
+        }
+      },
+      "version": ""
+    },
+    {
       "type": "Resource",
       "source_relative_path": "favicon.svg",
       "output": {
@@ -1274,40 +1284,390 @@
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/contexts.png",
+      "source_relative_path": "images/features/contexts.png",
       "output": {
         "resource": {
-          "relative_path": "images/contexts.png"
+          "relative_path": "images/features/contexts.png"
         }
       },
       "version": ""
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/resolution.png",
+      "source_relative_path": "images/features/resolution.png",
       "output": {
         "resource": {
-          "relative_path": "images/resolution.png"
+          "relative_path": "images/features/resolution.png"
         }
       },
       "version": ""
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/scopes.png",
+      "source_relative_path": "images/features/scopes.png",
       "output": {
         "resource": {
-          "relative_path": "images/scopes.png"
+          "relative_path": "images/features/scopes.png"
         }
       },
       "version": ""
     },
     {
       "type": "Resource",
-      "source_relative_path": "images/shapes.png",
+      "source_relative_path": "images/features/visuals.png",
       "output": {
         "resource": {
-          "relative_path": "images/shapes.png"
+          "relative_path": "images/features/visuals.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/text/alignment.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/text/alignment.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/text/red-text.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/text/red-text.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/text/text-styles.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/text/text-styles.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/text/text.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/text/text.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/arc.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/arc.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/arrow.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/arrow.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/axis.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/axis.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/box.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/box.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/capsule.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/capsule.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/circle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/circle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/cone.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/cone.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/cross.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/cross.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/cylinder.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/cylinder.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/dashed-line-3d.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/dashed-line-3d.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/dashed-line.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/dashed-line.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/dashed-poly-line.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/dashed-poly-line.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/dot.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/dot.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/line-3d.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/line-3d.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/line.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/line.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/pill.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/pill.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/poly-line.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/poly-line.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/quad.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/quad.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/rectangle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/rectangle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-box.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-box.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-circle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-circle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-pill.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-pill.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-quad.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-quad.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-rectangle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-rectangle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-sphere.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-sphere.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-triangle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-triangle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/solid-wedge.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/solid-wedge.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/sphere.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/sphere.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/text.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/text.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/triangle.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/triangle.png"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Resource",
+      "source_relative_path": "images/visual-thumbnails/wedge.png",
+      "output": {
+        "resource": {
+          "relative_path": "images/visual-thumbnails/wedge.png"
         }
       },
       "version": ""

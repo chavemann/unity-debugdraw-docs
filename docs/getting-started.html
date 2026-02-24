@@ -10,6 +10,7 @@
       <link rel="icon" href="../favicon.svg">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
       <meta name="docfx:navrel" content="../toc.html">
       <meta name="docfx:tocrel" content="toc.html">
       
@@ -87,6 +88,46 @@
         <article data-uid="">
 <h1 id="getting-started">Getting Started</h1>
 
+<h2 id="installation">Installation</h2>
+<p>To install, download the latest version from the <a href="https://github.com/chavemann/unity-debugdraw-docs/releases/latest">Unit Asset Store</a>,
+or from the <a href="https://github.com/chavemann/unity-debugdraw-docs/releases/latest">releases</a> page.</p>
+<h2 id="usage">Usage</h2>
+<p>First import the <code>DebugDraw</code> namespace.</p>
+<pre><code class="lang-csharp">using C.DebugDraw;
+</code></pre>
+<p>All draw commands are accessed through the static <code>Draw</code> class.<br>
+Visuals are wireframe by default, but some also provide <code>Solid</code> or filled variants,
+e.g. <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Circle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">Circle</a> and <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidCircle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">SolidCircle</a>.</p>
+<pre><code class="lang-csharp">void Update() {
+    // Draws a line between `p1` and `p2` using the default color.
+    Draw.Line(p1, p2);
+}
+</code></pre>
+<h3 id="overloads">Overloads</h3>
+<p>Most draw commands provide overloads for common parameters, such as size or color, and duration.</p>
+<pre><code class="lang-csharp">// Draws a yellow line that lasts 1 and a half seconds.
+Draw.Line(p1, p2, Color.yellow, expiry: 1.5f);
+</code></pre>
+<p>Property setters can also be chained to set less common parameters.</p>
+<pre><code class="lang-csharp">Draw.Arrow(p1, p2)
+    // Set the start and end colors.
+    .Color(clr1, clr2)
+    // Make the arrowhead orients itself along the Y axis.
+    Facing(new float3(0, 1, 0))
+    // Set the size and shape of the arrowhead.
+    .HeadSize(2, 1)
+    .HeadShape(ArrowHeadShape.Closed);
+</code></pre>
+<h2 id="defaultssettings">Defaults/Settings</h2>
+<p>Configuration is also done through the <code>Draw</code> class, and can changed at any time.</p>
+<pre><code class="lang-csharp">void Awake() {
+    // Sets the default color for all visuals.
+    Draw.Color.SetValue(Color.white);
+    
+    // Sets the opacity for all lines to 50%.
+    Draw.LineOpacity = 0.5f;
+}
+</code></pre>
 
 </article>
 

@@ -10,6 +10,7 @@
       <link rel="icon" href="../favicon.svg">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
       <meta name="docfx:navrel" content="../toc.html">
       <meta name="docfx:tocrel" content="toc.html">
       
@@ -87,6 +88,46 @@
         <article data-uid="">
 <h1 id="contexts">Contexts</h1>
 
+<p><code>DebugDraw</code> can be used within the <code>Update</code>, <code>LateUpdate</code> or <code>FixedUpdate</code> loop, at edit time,
+or to draw gizmos with minimal changes required.</p>
+<p>By default the <code>DebugDraw</code> mode is set to <a class="xref" href="../api/C.DebugDraw.UpdateMode.html#C_DebugDraw_UpdateMode_Update">Update</a>
+so no changes are required for running inside the <code>Update</code> loop.</p>
+<h2 id="fixedupdate">FixedUpdate</h2>
+<p>To draw from the <code>FixedUpdate</code> loop, simply set <a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_UpdateMode">Draw.UpdateMode</a>
+to <a class="xref" href="../api/C.DebugDraw.UpdateMode.html#C_DebugDraw_UpdateMode_FixedUpdate">FixedUpdate</a> during initialisation.</p>
+<pre><code class="lang-csharp">void Awake() {
+    Draw.UpdateMode = UpdateMode.FixedUpdate;
+}
+
+void FixedUpdate() {
+    // Drawing can now be safely done from within `FixedUpdate`.
+    Draw.Line(new(0, 0, 0), new(1, 1, 1));
+}
+</code></pre>
+<h2 id="editor-and-gizmos">Editor and Gizmos</h2>
+<p>Drawing will works seamlessly at edit time without any changes required.</p>
+<pre><code class="lang-csharp">[ExecuteAlways]
+public class EditorDemo : MonoBehaviour  {
+    void Update() {
+        Draw.Arrow(new(0, -1, 0), new(0, 1, 0), Color.yellow);
+    }
+}
+</code></pre>
+<pre><code class="lang-csharp">void OnDrawGizmos() {
+    Draw.Arrow(new(1, -1, 0), new(-1, 1, 0), Color.yellow);
+}
+
+// The `DrawGizmo` attribute can also be used for more control.
+[DrawGizmo(GizmoType.Selected)]
+static void DrawGizmosSelected(GizmosSectionAlways section, GizmoType gizmoType) {
+    Draw.Arrow(new(-1, -1, 0), new(1, 1, 0), Color.green);
+}
+
+[DrawGizmo(GizmoType.NonSelected)]
+static void DrawGizmosNonSelected(GizmosSectionAlways section, GizmoType gizmoType) {
+    Draw.Arrow(new(-1, -1, 0), new(1, 1, 0), Color.red);
+}
+</code></pre>
 
 </article>
 

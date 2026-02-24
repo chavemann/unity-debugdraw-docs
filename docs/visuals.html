@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Visuals | DebugDraw Documentation </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Visuals | DebugDraw Documentation ">
+      
+      
+      <link rel="icon" href="../favicon.svg">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/blob/master/Docs~/docs/visuals.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="visuals">Visuals</h1>
+
+<div class="visuals-grid">
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Dot_Unity_Mathematics_float3_C_DebugDraw_Types_Size_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/dot.png" alt="Dot" s>
+		<div class="label">Dot</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Line_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/line.png" alt="Line">
+		<div class="label">Line</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Line3D_Unity_Mathematics_float3_Unity_Mathematics_float3_C_DebugDraw_Types_Size_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/line-3d.png" alt="Line 3D">
+		<div class="label">Line 3D</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_DashedLine_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/dashed-line.png" alt="Dashed Line">
+		<div class="label">Dashed Line</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_DashedLine3D_Unity_Mathematics_float3_Unity_Mathematics_float3_C_DebugDraw_Types_Size_C_DebugDraw_Types_Dash_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/dashed-line-3d.png" alt="Dashed Line 3D">
+		<div class="label">Dashed Line 3D</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_PolyLine_System_Collections_Generic_List_Unity_Mathematics_float3__System_Collections_Generic_List_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/poly-line.png" alt="PolyLine">
+		<div class="label">PolyLine</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_DashedPolyLine_System_Collections_Generic_List_Unity_Mathematics_float3__C_DebugDraw_Types_Dash_System_Collections_Generic_List_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/dashed-poly-line.png" alt="Dashed PolyLine">
+		<div class="label">Dashed PolyLine</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Arrow_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/arrow.png" alt="Arrow">
+		<div class="label">Arrow</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Arc_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Single_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/arc.png" alt="Arc">
+		<div class="label">Arc</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Circle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/circle.png" alt="Circle">
+		<div class="label">Circle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidCircle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-circle.png" alt="Solid Circle">
+		<div class="label">Solid Circle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Wedge_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Single_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/wedge.png" alt="Wedge">
+		<div class="label">Wedge</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidWedge_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Single_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-wedge.png" alt="Solid Wedge">
+		<div class="label">Solid Wedge</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Pill_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/pill.png" alt="Pill">
+		<div class="label">Pill</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidPill_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-pill.png" alt="Solid Pill">
+		<div class="label">Solid Pill</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Rectangle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/rectangle.png" alt="Rectangle">
+		<div class="label">Rectangle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidRectangle_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-rectangle.png" alt="Solid Rectangle">
+		<div class="label">Solid Rectangle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Triangle_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/triangle.png" alt="Triangle">
+		<div class="label">Triangle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidTriangle_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-triangle.png" alt="Solid Triangle">
+		<div class="label">Solid Triangle</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Quad_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/quad.png" alt="Quad">
+		<div class="label">Quad</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidQuad_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-quad.png" alt="Solid Quad">
+		<div class="label">Solid Quad</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Cross_Unity_Mathematics_float3_Unity_Mathematics_float2_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/cross.png" alt="Cross">
+		<div class="label">Cross</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Axis_Unity_Mathematics_float3_C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/axis.png" alt="Axis">
+		<div class="label">Axis</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Box_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/box.png" alt="Box">
+		<div class="label">Box</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidBox_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-box.png" alt="Solid Box">
+		<div class="label">Solid Box</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Capsule_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/capsule.png" alt="Capsule">
+		<div class="label">Capsule</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Cone_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Single_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/cone.png" alt="Cone">
+		<div class="label">Cone</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Cylinder_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/cylinder.png" alt="Cylinder">
+		<div class="label">Cylinder</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Sphere_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/sphere.png" alt="Sphere">
+		<div class="label">Sphere</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_SolidSphere_Unity_Mathematics_float3_Unity_Mathematics_float3_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/solid-sphere.png" alt="Solid Sphere">
+		<div class="label">Solid Sphere</div>
+	</a>
+	<a class="xref" href="../api/C.DebugDraw.Draw.html#C_DebugDraw_Draw_Text_Unity_Mathematics_float3_System_ReadOnlySpan_System_Char__C_DebugDraw_Types_Size_C_DebugDraw_Types_TextAlign_System_Nullable_UnityEngine_Color__C_DebugDraw_Timing_ExpiryTime_">
+		<img src="../images/visual-thumbnails/text.png" alt="Text">
+		<div class="label">Text</div>
+	</a>
+</div>
+
+</article>
+
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          DebugDraw Documentation
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

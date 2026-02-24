@@ -6,17 +6,18 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Struct Facing | DebugDraw Documentation ">
       
-      <meta name="description" content="Controls how visuals are oriented, e.g. the normal/up/facing vector of a circle.  For convenience any of the following can be used directly anywhere a  value is expected:  	Any of the  enums. (Note that can&#39;t be valid for 	 as this requires explicitly specifying 	a direction.) A  or . 	A  or  with 	 representing the  and 	 the .">
+      <meta name="description" content="Controls how visuals are oriented, e.g. the normal/up/facing vector of a circle.  For convenience any of the following can be used directly anywhere a  value is expected:  	Any of the  enums. (Note that can&#39;t be valid for 	 as this requires explicitly specifying 	a direction.)  	A  	or . 	A  	or  with 	 	representing the  and 	 the .">
       <link rel="icon" href="../favicon.svg">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
       <meta name="docfx:navrel" content="../toc.html">
       <meta name="docfx:tocrel" content="toc.html">
       
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/new/master/apiSpec/new?filename=C_DebugDraw_Types_Facing.md&amp;value=---%0Auid%3A%20C.DebugDraw.Types.Facing%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -89,7 +90,7 @@
 
 
   <h1 id="C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing" class="text-break">
-Struct Facing  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L28"><i class="bi bi-code-slash"></i></a>
+Struct Facing  
   </h1>
 
   <div class="markdown summary"><p>Controls how visuals are oriented, e.g. the normal/up/facing
@@ -101,10 +102,14 @@ For convenience any of the following can be used directly anywhere a
 	Any of the <a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a> enums. (Note that can't be valid for
 	<a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_FacingMode_Value">Value</a> as this requires explicitly specifying
 	a direction.)
-</li><li>A <span class="xref">Unity.Mathematics.float3</span> or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</a>.</li><li>
-	A <span class="xref">Unity.Mathematics.float4</span> or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector4.html">Vector4</a> with
-	<span class="xref">Unity.Mathematics.float4.xyz</span> representing the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_axis">axis</a> and
-	<span class="xref">Unity.Mathematics.float4.w</span> the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_rotation">rotation</a>.
+</li><li>
+	A <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a>
+	or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</a>.</li><li>
+	A <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float4.html">float4</a>
+	or <a class="xref" href="https://docs.unity3d.com/ScriptReference/Vector4.html">Vector4</a> with
+	<span class="xref">float4.xyz</span>
+	representing the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_axis">axis</a> and
+	<a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float4.w.html">float4.w</a> the <a class="xref" href="C.DebugDraw.Types.Facing.html#C_DebugDraw_Types_Facing_rotation">rotation</a>.
 </li></ul>
 </div>
   <div class="markdown conceptual"></div>
@@ -133,7 +138,7 @@ For convenience any of the following can be used directly anywhere a
 
   <h3 id="C_DebugDraw_Types_Facing__ctor_C_DebugDraw_Types_FacingMode_Unity_Mathematics_float3_System_Single_" data-uid="C.DebugDraw.Types.Facing.#ctor(C.DebugDraw.Types.FacingMode,Unity.Mathematics.float3,System.Single)">
   Facing(FacingMode, float3, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L53"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -149,7 +154,7 @@ For convenience any of the following can be used directly anywhere a
   <dl class="parameters">
     <dt><code>mode</code> <a class="xref" href="C.DebugDraw.Types.FacingMode.html">FacingMode</a></dt>
     <dd></dd>
-    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
     <dt><code>rotation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd></dd>
@@ -172,7 +177,7 @@ For convenience any of the following can be used directly anywhere a
 
   <h3 id="C_DebugDraw_Types_Facing__ctor_Unity_Mathematics_float3_System_Single_" data-uid="C.DebugDraw.Types.Facing.#ctor(Unity.Mathematics.float3,System.Single)">
   Facing(float3, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L46"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -186,7 +191,7 @@ For convenience any of the following can be used directly anywhere a
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
-    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
     <dt><code>rotation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
     <dd></dd>
@@ -212,7 +217,7 @@ For convenience any of the following can be used directly anywhere a
 
   <h3 id="C_DebugDraw_Types_Facing_Camera" data-uid="C.DebugDraw.Types.Facing.Camera">
   Camera
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L35"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -248,7 +253,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_Global" data-uid="C.DebugDraw.Types.Facing.Global">
   Global
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L32"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -283,7 +288,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_axis" data-uid="C.DebugDraw.Types.Facing.axis">
   axis
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -300,7 +305,7 @@ on the individual visual's position.</p>
 
   <h4 class="section">Field Value</h4>
   <dl class="parameters">
-    <dt><span class="xref">float3</span></dt>
+    <dt><a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
   </dl>
 
@@ -317,7 +322,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_mode" data-uid="C.DebugDraw.Types.Facing.mode">
   mode
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -351,7 +356,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_rotation" data-uid="C.DebugDraw.Types.Facing.rotation">
   rotation
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L44"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -391,7 +396,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_GlobalOrCamera" data-uid="C.DebugDraw.Types.Facing.GlobalOrCamera">
   GlobalOrCamera()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L78"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -426,7 +431,7 @@ on the individual visual's position.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_Resolve_Unity_Mathematics_float3_" data-uid="C.DebugDraw.Types.Facing.Resolve(Unity.Mathematics.float3)">
   Resolve(float3)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L85"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -442,13 +447,13 @@ be returned, otherwise returns the explicitly set direction.</p>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
-    <dt><code>cameraDirection</code> <span class="xref">float3</span></dt>
+    <dt><code>cameraDirection</code> <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
   </dl>
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><span class="xref">float3</span></dt>
+    <dt><a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
   </dl>
 
@@ -468,7 +473,7 @@ be returned, otherwise returns the explicitly set direction.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_SetFrom_C_DebugDraw_Types_Facing_" data-uid="C.DebugDraw.Types.Facing.SetFrom(C.DebugDraw.Types.Facing)">
   SetFrom(Facing)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L116"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -505,7 +510,7 @@ is <a class="xref" href="C.DebugDraw.Types.FacingMode.html#C_DebugDraw_Types_Fac
 
   <h3 id="C_DebugDraw_Types_Facing_ToCamera" data-uid="C.DebugDraw.Types.Facing.ToCamera">
   ToCamera()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L104"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -537,7 +542,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_ToGlobal" data-uid="C.DebugDraw.Types.Facing.ToGlobal">
   ToGlobal()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L92"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -569,7 +574,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_ToString" data-uid="C.DebugDraw.Types.Facing.ToString">
   ToString()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L133"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -604,7 +609,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_ToValue" data-uid="C.DebugDraw.Types.Facing.ToValue">
   ToValue()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L98"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -636,7 +641,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_WithRotation_System_Single_" data-uid="C.DebugDraw.Types.Facing.WithRotation(System.Single)">
   WithRotation(float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L109"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -681,7 +686,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_C_DebugDraw_Types_Facing__Unity_Mathematics_float3" data-uid="C.DebugDraw.Types.Facing.op_Implicit(C.DebugDraw.Types.Facing)~Unity.Mathematics.float3">
   implicit operator float3(Facing)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L75"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -701,7 +706,7 @@ without altering its value.</p>
 
   <h4 class="section">Returns</h4>
   <dl class="parameters">
-    <dt><span class="xref">float3</span></dt>
+    <dt><a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
   </dl>
 
@@ -721,7 +726,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_C_DebugDraw_Types_FacingMode__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(C.DebugDraw.Types.FacingMode)~C.DebugDraw.Types.Facing">
   implicit operator Facing(FacingMode)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L72"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -761,7 +766,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_Unity_Mathematics_float3__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(Unity.Mathematics.float3)~C.DebugDraw.Types.Facing">
   implicit operator Facing(float3)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L60"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -775,7 +780,7 @@ without altering its value.</p>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
-    <dt><code>axis</code> <span class="xref">float3</span></dt>
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float3.html">float3</a></dt>
     <dd></dd>
   </dl>
 
@@ -801,7 +806,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_Unity_Mathematics_float4__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(Unity.Mathematics.float4)~C.DebugDraw.Types.Facing">
   implicit operator Facing(float4)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L66"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -815,7 +820,7 @@ without altering its value.</p>
 
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
-    <dt><code>axis</code> <span class="xref">float4</span></dt>
+    <dt><code>axis</code> <a class="xref" href="https://docs.unity3d.com/Packages/com.unity.mathematics@1.3/api/Unity.Mathematics.float4.html">float4</a></dt>
     <dd></dd>
   </dl>
 
@@ -841,7 +846,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_UnityEngine_Vector3__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(UnityEngine.Vector3)~C.DebugDraw.Types.Facing">
   implicit operator Facing(Vector3)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L63"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -881,7 +886,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Facing_op_Implicit_UnityEngine_Vector4__C_DebugDraw_Types_Facing" data-uid="C.DebugDraw.Types.Facing.op_Implicit(UnityEngine.Vector4)~C.DebugDraw.Types.Facing">
   implicit operator Facing(Vector4)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Facing.cs/#L69"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">

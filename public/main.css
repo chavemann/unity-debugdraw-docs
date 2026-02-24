@@ -4,6 +4,14 @@
 [data-bs-theme=light] {
 }
 
+* + h2 {
+	margin-top: 1rem;
+}
+
+img.example {
+	border-radius: 0.25em;
+}
+
 .member-section {
 	margin-left: 1em;
 	padding-left: 1em;

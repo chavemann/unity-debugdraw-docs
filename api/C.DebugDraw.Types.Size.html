@@ -6,17 +6,18 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Struct Size | DebugDraw Documentation ">
       
-      <meta name="description" content="Allow representing different kinds of sizes, e.g. absolute or relative.">
+      <meta name="description" content="Allow representing different kinds of sizes, e.g. absolute or relative. For convenience float will be implicitly converted to an absolute size, so any parameter expecting a Size can simply be passed a float value.">
       <link rel="icon" href="../favicon.svg">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
+      <link rel="stylesheet" href="../public/debug-draw.css">
       <meta name="docfx:navrel" content="../toc.html">
       <meta name="docfx:tocrel" content="toc.html">
       
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/cmann1/unit-debug-draw/new/master/apiSpec/new?filename=C_DebugDraw_Types_Size.md&amp;value=---%0Auid%3A%20C.DebugDraw.Types.Size%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -89,10 +90,12 @@
 
 
   <h1 id="C_DebugDraw_Types_Size" data-uid="C.DebugDraw.Types.Size" class="text-break">
-Struct Size  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L9"><i class="bi bi-code-slash"></i></a>
+Struct Size  
   </h1>
 
-  <div class="markdown summary"><p>Allow representing different kinds of sizes, e.g. absolute or relative.</p>
+  <div class="markdown summary"><p>Allow representing different kinds of sizes, e.g. absolute or relative.<br>
+For convenience <code>float</code> will be implicitly converted to an absolute size,
+so any parameter expecting a <code>Size</code> can simply be passed a <code>float</code> value.</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -120,7 +123,7 @@ Struct Size  <a class="header-action link-secondary" title="View source" href="h
 
   <h3 id="C_DebugDraw_Types_Size__ctor_C_DebugDraw_Types_SizeMode_System_Single_" data-uid="C.DebugDraw.Types.Size.#ctor(C.DebugDraw.Types.SizeMode,System.Single)">
   Size(SizeMode, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L30"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -157,7 +160,7 @@ Struct Size  <a class="header-action link-secondary" title="View source" href="h
 
   <h3 id="C_DebugDraw_Types_Size__ctor_C_DebugDraw_Types_SizeMode_System_Single_System_Single_" data-uid="C.DebugDraw.Types.Size.#ctor(C.DebugDraw.Types.SizeMode,System.Single,System.Single)">
   Size(SizeMode, float, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L37"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -199,7 +202,7 @@ Struct Size  <a class="header-action link-secondary" title="View source" href="h
 
   <h3 id="C_DebugDraw_Types_Size_maxSize" data-uid="C.DebugDraw.Types.Size.maxSize">
   maxSize
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L28"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -234,7 +237,7 @@ Struct Size  <a class="header-action link-secondary" title="View source" href="h
 
   <h3 id="C_DebugDraw_Types_Size_mode" data-uid="C.DebugDraw.Types.Size.mode">
   mode
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L15"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -269,7 +272,7 @@ Struct Size  <a class="header-action link-secondary" title="View source" href="h
 
   <h3 id="C_DebugDraw_Types_Size_value" data-uid="C.DebugDraw.Types.Size.value">
   value
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L23"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -312,7 +315,7 @@ a percentage.</p>
 
   <h3 id="C_DebugDraw_Types_Size_Auto_System_Single_System_Single_" data-uid="C.DebugDraw.Types.Size.Auto(System.Single,System.Single)">
   Auto(float, float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -356,7 +359,7 @@ size.</p>
 
   <h3 id="C_DebugDraw_Types_Size_Relative_System_Single_" data-uid="C.DebugDraw.Types.Size.Relative(System.Single)">
   Relative(float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L47"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -397,7 +400,7 @@ size.</p>
 
   <h3 id="C_DebugDraw_Types_Size_ToAbsolute" data-uid="C.DebugDraw.Types.Size.ToAbsolute">
   ToAbsolute()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L66"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -429,7 +432,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Size_ToAuto" data-uid="C.DebugDraw.Types.Size.ToAuto">
   ToAuto()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L78"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -461,7 +464,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Size_ToRelative" data-uid="C.DebugDraw.Types.Size.ToRelative">
   ToRelative()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L72"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -497,7 +500,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Size_op_Implicit_C_DebugDraw_Types_SizeMode__C_DebugDraw_Types_Size" data-uid="C.DebugDraw.Types.Size.op_Implicit(C.DebugDraw.Types.SizeMode)~C.DebugDraw.Types.Size">
   implicit operator Size(SizeMode)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L59"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
@@ -537,7 +540,7 @@ without altering its value.</p>
 
   <h3 id="C_DebugDraw_Types_Size_op_Implicit_System_Single__C_DebugDraw_Types_Size" data-uid="C.DebugDraw.Types.Size.op_Implicit(System.Single)~C.DebugDraw.Types.Size">
   implicit operator Size(float)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/cmann1/unit-debug-draw/blob/master/Runtime/Scripts/Types/Size.cs/#L56"><i class="bi bi-code-slash"></i></a>
+  
   </h3>
 
   <div class="member-section">
